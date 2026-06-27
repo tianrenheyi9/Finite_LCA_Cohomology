@@ -1,2 +1,4 @@
 # Finite_LCA_Cohomology
-This is the source code for the paper https://arxiv.org/abs/2509.07332 
+This repository contains the source code (Mathematica) for the paper: https://arxiv.org/abs/2509.07332
+
+A more comprehensive Python implementation is currently under development and will be released soon.
