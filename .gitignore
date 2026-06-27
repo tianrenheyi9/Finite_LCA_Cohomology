@@ -1,0 +1,27 @@
+# Wolfram Mathematica
+*.nb.cache
+*.m.cache
+
+# Mathematica autosave / backup
+*.nb~
+*.m~
+*.nb.bak
+*.m.bak
+*.mx
+*.mx.bak
+
+# Wolfram Eclipse / Workbench IDE metadata
+.metadata/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*~
